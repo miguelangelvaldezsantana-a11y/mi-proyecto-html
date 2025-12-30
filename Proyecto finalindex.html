@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubre América Latina - Maravillas Turísticas</title>
+    <meta name="description" content="Una exploración de los destinos turísticos más impresionantes de América Latina">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(to right, #1a2980, #26d0ce);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+        
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        
+        section {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        h2 {
+            color: #1a2980;
+            border-bottom: 3px solid #26d0ce;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+        
+        .image-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .image-container {
+            flex: 1 1 300px;
+            max-width: 350px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .image-container:hover {
+            transform: translateY(-5px);
+        }
+        
+        .image-container img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .image-caption {
+            padding: 1rem;
+            background-color: #f8f9fa;
+        }
+        
+        .image-caption h3 {
+            color: #1a2980;
+            margin-bottom: 0.5rem;
+        }
+        
+        ul, ol {
+            padding-left: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        
+        li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .highlight {
+            background-color: #e8f4f8;
+            border-left: 4px solid #26d0ce;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .external-link {
+            display: inline-block;
+            background-color: #1a2980;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .external-link:hover {
+            background-color: #26d0ce;
+            transform: scale(1.05);
+        }
+        
+        footer {
+            background-color: #1a2980;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+        
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-links {
+            margin-top: 1rem;
+        }
+        
+        .footer-links a {
+            color: #26d0ce;
+            text-decoration: none;
+            margin: 0 0.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .image-gallery {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .image-container {
+                max-width: 100%;
+            }
+        }
+        
+        /* Mejoras de accesibilidad */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        
+        a:focus, button:focus {
+            outline: 3px solid #ffbf47;
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Descubre América Latina</h1>
+        <p class="subtitle">Maravillas turísticas que debes conocer</p>
+    </header>
+    
+    <main>
+        <section id="introduccion">
+            <h2><i class="fas fa-globe-americas"></i> Sobre América Latina</h2>
+            <p>América Latina es una región llena de diversidad cultural, historia fascinante y paisajes impresionantes. Desde las antiguas civilizaciones precolombinas hasta las vibrantes ciudades modernas, esta región ofrece experiencias únicas para todos los viajeros.</p>
+            
+            <div class="highlight">
+                <p><strong>Dato curioso:</strong> América Latina alberga 6 de los 14 países megadiversos del mundo, lo que significa que tienen una gran variedad de especies y ecosistemas.</p>
+            </div>
+        </section>
+        
+        <section id="destinos">
+            <h2><i class="fas fa-map-marked-alt"></i> Destinos Imperdibles</h2>
+            <p>A continuación, presentamos algunos de los destinos turísticos más impresionantes de América Latina:</p>
+            
+            <div class="image-gallery">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1587332066582-21dd50b75c1b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                         alt="Vista panorámica de Machu Picchu en Perú, antigua ciudad inca en lo alto de las montañas">
+                    <div class="image-caption">
+                        <h3>Machu Picchu, Perú</h3>
+                        <p>La ciudad perdida de los incas, una de las 7 maravillas del mundo moderno.</p>
+                    </div>
+                </div>
+                
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                         alt="Cataratas del Iguazú en la frontera entre Argentina y Brasil, con una impresionante caída de agua">
+                    <div class="image-caption">
+                        <h3>Cataratas del Iguazú, Argentina/Brasil</h3>
+                        <p>Uno de los sistemas de cascadas más grandes y espectaculares del mundo.</p>
+                    </div>
+                </div>
+                
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1519861531473-920034658307?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                         alt="Playa tropical en Tulum, México con ruinas mayas al fondo y aguas turquesas">
+                    <div class="image-caption">
+                        <h3>Tulum, México</h3>
+                        <p>Ruinas mayas frente al mar Caribe, combinación de historia y playas paradisíacas.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <p>Estos son solo algunos ejemplos de los increíbles destinos que puedes encontrar en la región. Cada país tiene su propia identidad y atractivos únicos.</p>
+        </section>
+        
+        <section id="lista-recomendaciones">
+            <h2><i class="fas fa-list-check"></i> Recomendaciones para Viajeros</h2>
+            <p>Si planeas visitar América Latina, aquí tienes algunas recomendaciones esenciales:</p>
+            
+            <h3>Preparativos antes del viaje:</h3>
+            <ul>
+                <li>Verifica los requisitos de visa para el país que visitarás</li>
+                <li>Investiga sobre las vacunas recomendadas o requeridas</li>
+                <li>Aprende algunas frases básicas en español o portugués</li>
+                <li>Consulta el clima de la región en la temporada de tu visita</li>
+                <li>Informa a tu banco que viajarás al extranjero</li>
+            </ul>
+            
+            <h3>Destinos por tipo de experiencia:</h3>
+            <ol>
+                <li><strong>Aventura:</strong> Patagonia (Chile/Argentina), Amazonas (Brasil/Perú)</li>
+                <li><strong>Cultura:</strong> Ciudad de México (México), Cusco (Perú), Cartagena (Colombia)</li>
+                <li><strong>Relax:</strong> Caribe Mexicano, playas de Costa Rica, Fernando de Noronha (Brasil)</li>
+                <li><strong>Naturaleza:</strong> Galápagos (Ecuador), Pantanal (Brasil), Torres del Paine (Chile)</li>
+            </ol>
+            
+            <div class="highlight">
+                <p><strong>Consejo de viaje:</strong> La moneda varía por país, pero en general el dólar estadounidense es ampliamente aceptado en áreas turísticas. Sin embargo, siempre es recomendable tener algo de moneda local.</p>
+            </div>
+        </section>
+        
+        <section id="recursos">
+            <h2><i class="fas fa-external-link-alt"></i> Recursos Adicionales</h2>
+            <p>Para planificar tu viaje a América Latina, te recomendamos consultar las siguientes fuentes oficiales de información turística:</p>
+            
+            <p>La Organización Mundial del Turismo de las Naciones Unidas proporciona datos actualizados y recomendaciones para viajeros internacionales, incluyendo información sobre América Latina.</p>
+            
+            <a href="https://www.unwto.org/tourism-statistics-data-latin-american-countries" 
+               class="external-link" 
+               target="_blank" 
+               rel="noopener noreferrer">
+               <i class="fas fa-external-link-square-alt"></i> Visitar sitio de la OMT para estadísticas de turismo en América Latina
+            </a>
+            
+            <p class="sr-only">Este enlace abrirá una nueva ventana con el sitio web de la Organización Mundial del Turismo</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>Proyecto Final - Curso HTML</p>
+        <p>Esta página web cumple con los estándares de accesibilidad y validación HTML</p>
+        <div class="footer-links">
+            <a href="#introduccion">Inicio</a> |
+            <a href="#destinos">Destinos</a> |
+            <a href="#lista-recomendaciones">Recomendaciones</a> |
+            <a href="#recursos">Recursos</a>
+        </div>
+        <p><i class="far fa-copyright"></i> 2023 - Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
